@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "title": "Cappy-Barrage",
+      "type": "game",
+      "featured": true,
+      "description": "Third person platformer-shooter game. Capstone project developed with a team of 14 others in Unreal Engine 5.7.",
+      "media": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/v0yamrq9TEs"
+      },
+      "links": {
+        "steam": "https://store.steampowered.com/app/5249600/CappyBarrage/",
+        "writeup": "/posts/cappy-barrage/"
+      }
+    },
+    {
+      "title": "Jobert : An Explosive Adventure",
+      "type": "game",
+      "featured": false,
+      "description": "Bomb jumping platformer game, developed in a team of 6 over a semester at University using Unity!",
+      "media": { "type": "image", "url": "/media/jobert.png" },
+      "links": {
+        "itchIO": "https://ribeastie.itch.io/joberts-explosive-adventure"
+      }
+    },
+    {
+      "title": "Pirate's Paint",
+      "type": "software",
+      "featured": true,
+      "description": "A fun android painting application for drawing on the go! Supports multiple drawing layers. Integrates with modern Google APIs like image recognition and suggestion. Also features cloud storage using Firebase. Developed by a wonderful team of three: <a href=\"https://github.com/homeofhx\">@homeofhx</a>, <a href=\"https://github.com/sepaloscodigos\">@sepaloscodigos</a>, and myself!",
+      "media": { "type": "image", "url": "/media/pixelPirates.jpg" },
+      "links": {}
+    },
+    {
+      "title": "Priss Quest",
+      "type": "game",
+      "featured": true,
+      "description": "Gamejam platformer game developed on a team of two. I was the sole programmer with my friend <a href=\"https://vgen.co/Superkiak\">@superkiak</a> as the artist. Made in Gamemaker Studio.",
+      "media": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/M_aeA3LLpMc"
+      },
+      "links": { "itchIO": "https://ribeastie.itch.io/priss-quest" }
+    }
+  ]
+}

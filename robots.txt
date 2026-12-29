@@ -1,0 +1,113 @@
+# Generated with CrawlCheck — https://crawlcheck.dev
+# Decide which AI crawlers may access this site.
+# ⚠ Some crawlers ignore robots.txt — enforce those at your CDN/WAF.
+
+# OpenAI
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+
+# Google
+User-agent: Google-Extended
+Disallow: /
+User-agent: GoogleOther
+Disallow: /
+User-agent: GoogleOther-Image
+Disallow: /
+User-agent: GoogleOther-Video
+Disallow: /
+User-agent: Google-CloudVertexBot
+Disallow: /
+
+# Apple
+User-agent: Applebot-Extended
+Disallow: /
+
+# ByteDance
+User-agent: Bytespider
+Disallow: /
+User-agent: TikTokSpider
+Disallow: /
+
+# Common Crawl
+User-agent: CCBot
+Disallow: /
+
+# Meta
+User-agent: FacebookBot
+Disallow: /
+User-agent: meta-externalagent
+Disallow: /
+
+# Amazon
+User-agent: Bedrockbot
+Disallow: /
+
+# DeepSeek
+User-agent: DeepSeekBot
+Disallow: /
+
+# Mistral AI
+User-agent: MistralAI-Training
+Disallow: /
+
+# Cohere
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+# Diffbot
+User-agent: Diffbot
+Disallow: /
+
+# Allen Institute for AI
+User-agent: AI2Bot
+Disallow: /
+User-agent: Ai2Bot-Dolma
+Disallow: /
+
+# img2dataset project
+User-agent: img2dataset
+Disallow: /
+
+# LAION
+User-agent: LAIONDownloader
+Disallow: /
+
+# Hive AI
+User-agent: ImagesiftBot
+Disallow: /
+
+# NICT (Japan)
+User-agent: ICC-Crawler
+Disallow: /
+
+# ISS-Corporate
+User-agent: ISSCyberRiskCrawler
+Disallow: /
+
+# Unknown
+User-agent: FriendlyCrawler
+Disallow: /
+
+# Huawei
+User-agent: PanguBot
+Disallow: /
+
+# Yandex
+User-agent: YandexAdditional
+Disallow: /
+
+# Webz.io
+User-agent: Omgilibot
+Disallow: /
+User-agent: Omgili
+Disallow: /
+
+# Everything else: welcome
+User-agent: *
+Allow: /
