@@ -152,6 +152,7 @@ function setPortfolioItems(projectData) {
         projectMediaContainer.classList.add(
           "project-media-container",
           "full-percent-size",
+          "flex-fully-centered"
         );
 
         const media = project.media["type"] === "video"

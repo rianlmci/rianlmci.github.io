@@ -42,6 +42,28 @@
         "url": "https://www.youtube.com/embed/M_aeA3LLpMc"
       },
       "links": { "itchIO": "https://ribeastie.itch.io/priss-quest" }
+    },
+    {
+      "title": "A Werewolf Is A Werewolf",
+      "type": "game",
+      "featured": false,
+      "description": "Serious Game with LGBTQIA+ undertones. A top down puzzle game starring two werewolves: Nora and Oscar. Made in Gamemaker Studio with a team of 5 over a single semester of university!",
+      "media": {
+        "type": "video",
+        "url": "https://www.youtube.com/embed/6SMoBZ8Md0s"
+      },
+      "links": { "itchIO": "https://corviscape.itch.io/a-werewolf-is-a-werewolf" }
+    },
+    {
+      "title": "This Website!",
+      "type": "software",
+      "featured": false,
+      "description": "This website was lovingly developed by me! I will do a writeup later :).",
+      "media": {
+        "type": "image",
+        "url": "/media/websiteScreenshot.png"
+      },
+      "links": { "github": "https://github.com/rianlmci/rianlmci.github.io" }
     }
   ]
 }
