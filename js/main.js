@@ -3,47 +3,38 @@ import * as Utils from "./utils/utils.js";
 document.addEventListener("DOMContentLoaded", async () => {
   Utils.defineAllCustomElements();
   Utils.updateTitle();
-  const hasSideNav =
-    document.getElementById("main-area-container-with-side-nav") !== null;
-  const mainAreaContainer = hasSideNav
-    ? document.getElementById("main-area-container-with-side-nav")
-    : document.getElementById("main-area-container");
+  const mainAreaContainer = document.querySelector("main > div");
   mainAreaContainer.addEventListener("scroll", Utils.showHideToTopButton);
-  if (hasSideNav) {
-    Utils.setUpScrollNavItems("main-content-navigation-link");
-  }
+
   switch (document.title) {
     case "Rianna McIntyre's Home":
-      try {
-        const portfolioCreator = await import(
-          "./portfolio/portfolioCreator.js"
-        );
-        const portfolioData = await portfolioCreator.getProjectData(true);
-        portfolioCreator.setPortfolioItems(portfolioData);
-        const portfolioLoading = document.getElementById("portfolio-loading");
-        const portfolioContent = document.getElementById("portfolio-content");
-        portfolioLoading.classList.toggle("hidden");
-        portfolioContent.classList.toggle("hidden");
-      } catch (error) {
-        throw new Error(`Error getting project data! the error was ${error}!`);
-      }
+      await doPortfolioWork(true);
       break;
     case "Rianna McIntyre's Projects":
-      try {
-        const portfolioCreator = await import(
-          "./portfolio/portfolioCreator.js"
-        );
-        const portfolioData = await portfolioCreator.getProjectData(false);
-        portfolioCreator.setProjectCounter(portfolioData);
-        portfolioCreator.setPortfolioTypeButtons(portfolioData);
-        portfolioCreator.setPortfolioItems(portfolioData);
-        const portfolioLoading = document.getElementById("portfolio-loading");
-        const portfolioContent = document.getElementById("portfolio-content");
-        portfolioLoading.classList.toggle("hidden");
-        portfolioContent.classList.toggle("hidden");
-      } catch (error) {
-        throw new Error(`Error getting project data! the error was ${error}!`);
-      }
+      await doPortfolioWork(false);
       break;
   }
 });
+
+/**
+ * Does portfolio preparation work based on the page we are on
+ * @param {boolean} isHome if we are home page or not
+ */
+async function doPortfolioWork(isHome) {
+  try {
+    const portfolioCreator = await import(
+      "./portfolio/portfolioCreator.js"
+    );
+
+    const portfolioData = await portfolioCreator.getProjectData(isHome);
+
+    if (!isHome) {
+      portfolioCreator.setProjectCounter(portfolioData);
+      portfolioCreator.setPortfolioTypeButtons(portfolioData);
+    }
+
+    portfolioCreator.setPortfolioItems(portfolioData);
+  } catch (error) {
+    throw new Error(`Error getting project data! the error was ${error}!`);
+  }
+}

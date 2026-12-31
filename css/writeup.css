@@ -1,0 +1,105 @@
+.trailer {
+  width: 75%;
+  aspect-ratio: 16/9;
+}
+
+.subtitle {
+  font-family: "Asul", serif;
+  margin: 0;
+  -webkit-text-stroke-color: var(--secondary);
+}
+
+.subtitle-of-h3 {
+  font-size: calc(1.32 * var(--headingText));
+  -webkit-text-stroke-width: calc(0.04 * 1.32 * var(--headingText));
+}
+
+.sub-subtitle-of-h3 {
+  font-size: calc(1.15 * var(--headingText));
+  -webkit-text-stroke-width: calc(0.04 * 1.15 * var(--headingText));
+}
+
+.sub-sub-subtitle-of-h3 {
+  font-size: calc(1 * var(--headingText));
+  -webkit-text-stroke-width: calc(0.04 * 1 * var(--headingText));
+}
+.bottom-dashed {
+  width: 100%;
+  border-width: 0 0 0.075rem 0;
+  border-style: dashed;
+  border-color: var(--onPrimary);
+  padding-bottom: calc(0.5 * var(--content-padding));
+}
+
+#details-and-responsibilities {
+  grid-template-areas: "details responsibilities";
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.slim-secondary-grid {
+  display: grid;
+  padding: 0;
+  background-color: var(--secondary);
+  border: 0.075rem solid white;
+  border-radius: 30px;
+  gap: calc(2 * var(--content-padding));
+}
+
+#details, #responsibilities {
+  display: flex;
+  flex-direction: column;
+}
+
+#details {
+  border-width: 0 0.075rem 0 0;
+  border-style: solid;
+  border-color: white;
+  grid-area: details;
+}
+
+#responsibilities {
+  grid-area: responsibilities;
+}
+
+.grid-inner-content {
+  padding: calc(2 * var(--content-padding));
+}
+
+.grid-inner-images {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: calc(100% - 2 * var(--content-padding));
+  width: calc(100% - 2 * var(--content-padding));
+}
+
+.action-and-blueprints {
+  grid-template-areas: "code-in-action blueprint-snippet";
+  grid-template-columns: repeat(2, 1fr);
+}
+.code-in-action {
+  border-width: 0 0.075rem 0 0;
+  border-style: solid;
+  border-color: white;
+  grid-area: code-in-action;
+}
+
+.blueprint-snippet {
+  grid-area: blueprint-snippet;
+}
+
+/*#region mobile view*/
+@media screen and (max-width: 800px) {
+  .action-and-blueprints {
+    grid-template-areas:
+      "code-in-action"
+      "blueprint-snippet";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, 1fr);
+  }
+
+  .grid-inner-content {
+    display: flex;
+    flex-direction: column;
+  }
+}

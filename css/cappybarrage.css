@@ -1,34 +1,49 @@
+#full-responsibilities {
+  grid-template-areas:
+    "engineering-responsibilities artwork-responsibilities organization-responsibilities";
+  grid-template-columns: repeat(3, 1fr);
+}
+
+#engineering-responsibilities {
+  grid-area: engineering-responsibilities;
+}
+
+#artwork-responsibilities {
+  border-width: 0 0.075rem 0 0.075rem;
+  border-style: solid;
+  border-color: white;
+  grid-area: artwork-responsibilities;
+}
+
+#organization-responsibilities {
+  grid-area: organization-responsibilities;
+}
+
 #art-grid {
-  max-width: 75%;
-  flex-direction: row;
-  justify-content: space-evenly;
-  flex-wrap: wrap;
+  padding: 1rem;
+  gap: 0.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
 }
 
-#art-grid > img {
-  max-width: 100%;
-  object-fit: cover;
-  margin: calc(2 * var(--content-padding)) 0 calc(2 * var(--content-padding)) 0;
-}
+/*#region mobile view*/
+@media screen and (max-width: 800px) {
+  #full-responsibilities {
+    grid-template-areas:
+      "engineering-responsibilities"
+      "artwork-responsibilities"
+      "organization-responsibilities";
+    grid-template-columns: 1fr;
+  }
 
-/* From: 
-https://www.smashingmagazine.com/2014/02/making-embedded-content-work-in-responsive-design/ 
-*/
-.video-container {
-  position: relative;
-  overflow: hidden;
-  padding-top: 56.25%;
-}
+  #artwork-responsibilities {
+    border-width: 0.075rem 0 0.075rem 0;
+    border-style: solid;
+    border-color: white;
+    grid-area: artwork-responsibilities;
+  }
 
-/* From: 
-https://www.smashingmagazine.com/2014/02/making-embedded-content-work-in-responsive-design/ 
-*/
-.i-frame-video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  border: 0;
-  max-width: 75%;
-  width: 100%;
-  height: 100%;
+  #art-grid {
+    grid-template-columns: 1fr;
+  }
 }

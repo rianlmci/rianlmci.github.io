@@ -152,7 +152,7 @@ function setPortfolioItems(projectData) {
         projectMediaContainer.classList.add(
           "project-media-container",
           "full-percent-size",
-          "flex-fully-centered"
+          "flex-fully-centered",
         );
 
         const media = project.media["type"] === "video"
@@ -239,7 +239,15 @@ function setPortfolioItems(projectData) {
         portfolioContainer.append(projectItem);
       },
     );
+    togglePortfolioVisibility();
   }
+}
+
+function togglePortfolioVisibility() {
+  const portfolioLoading = document.getElementById("portfolio-loading");
+  const portfolioContent = document.getElementById("portfolio-content");
+  portfolioLoading.classList.toggle("hidden");
+  portfolioContent.classList.toggle("hidden");
 }
 
 export {

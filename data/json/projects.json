@@ -52,7 +52,9 @@
         "type": "video",
         "url": "https://www.youtube.com/embed/6SMoBZ8Md0s"
       },
-      "links": { "itchIO": "https://corviscape.itch.io/a-werewolf-is-a-werewolf" }
+      "links": {
+        "itchIO": "https://corviscape.itch.io/a-werewolf-is-a-werewolf"
+      }
     },
     {
       "title": "This Website!",

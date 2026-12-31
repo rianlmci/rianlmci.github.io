@@ -4,6 +4,7 @@ import { toTopButtonContainer } from "../components/toTopButtonContainer.js";
 import { mainBackground } from "../components/mainBackground.js";
 import { mainBackgroundOverlay } from "../components/mainBackgroundOverlay.js";
 import { floatingSparksBackgroundEffect } from "../components/floatingSparksBackgroundEffect.js";
+import { contentSideNav } from "../components/contentSideNav.js";
 export const scrollOptions = {
   behavior: "smooth",
   block: "start",
@@ -146,54 +147,11 @@ function defineAllCustomElements() {
     "main-background": mainBackground,
     "main-background-overlay": mainBackgroundOverlay,
     "floating-sparks-background-effect": floatingSparksBackgroundEffect,
+    "content-side-nav": contentSideNav,
   };
 
   for (const [key, value] of Object.entries(elementDictionary)) {
     customElements.define(key, value);
-  }
-}
-
-/**
- * @summary sets up the event logic for scrolling navigation links
- * @author rianlmci on Github
- * @param {string} navLinkClassName the class name assigned to all navigation anchor tags
- * @param {object} options optional object that can passed for different scrolling behaviors @see {@link https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView#options}
- * @requires ID on the scroll target that matches anchor tags' HREF value.
- * @requires Scrollable parent element for the link target. @see {@link https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow}
- * @throws if elements with ``navLinkClassName`` are not anchor tags
- * @throws if elements with ``navLinkClassName`` do not have HREF
- * @throws if elements with ``navLinkClassName``'s HREF value is not an ``#id``
- */
-function setUpScrollNavItems(
-  navLinkClassName,
-  options = { behavior: "smooth", block: "start", inline: "center" },
-) {
-  const scrollNavLinks = document.getElementsByClassName(navLinkClassName);
-  for (const scrollNavLink of scrollNavLinks) {
-    if (scrollNavLink.tagName !== `A`) {
-      throw new Error(
-        `Element with class name ${navLinkClassName} was not an anchor tag!`,
-      );
-    }
-
-    const linkID = scrollNavLink.getAttribute("href");
-
-    if (!linkID) {
-      throw new Error(
-        `an anchor tag with class name ${navLinkClassName} did not have an href`,
-      );
-    }
-
-    if (!linkID.startsWith(`#`)) {
-      throw new Error(
-        `a scroll nav link should have an href value of an #ID "${linkID}" is not an #ID.`,
-      );
-    }
-
-    scrollNavLink.onclick = (event) => {
-      event.preventDefault();
-      scrollToElement(linkID, options);
-    };
   }
 }
 
@@ -224,7 +182,7 @@ export {
   defineAllCustomElements,
   fetchDataFromFile,
   loadHTMLIntoId,
-  setUpScrollNavItems,
+  scrollToElement,
   showHideToTopButton,
   updateTitle,
 };
