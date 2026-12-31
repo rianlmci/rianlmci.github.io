@@ -34,7 +34,7 @@
       "artwork-responsibilities"
       "organization-responsibilities";
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(3,1fr);
+    grid-template-rows: auto;
   }
 
   #artwork-responsibilities {

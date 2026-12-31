@@ -581,7 +581,7 @@ ol li::before {
 
 #main-content {
   grid-area: main-content;
-  min-width: fit-content;
+  /*min-width: fit-content;*/
 }
 
 .full-height-aspect-ratio {
