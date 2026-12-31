@@ -26,17 +26,9 @@
   justify-items: center;
 }
 
+
 /*#region mobile view*/
 @media screen and (max-width: 800px) {
-  #full-responsibilities {
-    grid-template-areas:
-      "engineering-responsibilities"
-      "artwork-responsibilities"
-      "organization-responsibilities";
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-  }
-
   #artwork-responsibilities {
     border-width: 0.075rem 0 0.075rem 0;
     border-style: solid;
@@ -46,5 +38,10 @@
 
   #art-grid {
     grid-template-columns: 1fr;
+  }
+
+  #full-responsibilities {
+    display: flex;
+    flex-direction: column;
   }
 }
