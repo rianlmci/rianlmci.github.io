@@ -1,5 +1,12 @@
-.trailer {
+
+
+#trailer-container {
   width: 75%;
+  flex-direction: column;
+  display: flex;  
+}
+
+.trailer {
   aspect-ratio: 16/9;
 }
 
