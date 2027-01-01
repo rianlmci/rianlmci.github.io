@@ -1,6 +1,7 @@
 #type-buttons {
   display: flex;
   gap: 0.4rem;
+  margin-top: 1em;
   white-space: nowrap;
   flex-wrap: wrap;
 }
@@ -10,13 +11,6 @@
   margin-bottom: 0.5em;
   padding: 0.5em;
   border-radius: 5px;
-}
-
-#type-buttons {
-  margin-top: 1em;
-}
-
-.type-button {
   background-color: var(--secondary);
   color: var(--onSecondary);
   font-size: 0.7rem;
