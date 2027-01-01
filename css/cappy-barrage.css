@@ -26,7 +26,6 @@
   justify-items: center;
 }
 
-
 /*#region mobile view*/
 @media screen and (max-width: 800px) {
   #artwork-responsibilities {

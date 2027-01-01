@@ -1,9 +1,7 @@
-
-
 #trailer-container {
   width: 75%;
   flex-direction: column;
-  display: flex;  
+  display: flex;
 }
 
 .trailer {
@@ -110,7 +108,7 @@
     display: flex;
     flex-direction: column;
   }
-  
+
   #details-and-responsibilities {
     display: flex;
     flex-direction: column;

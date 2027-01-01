@@ -19,7 +19,12 @@
       "type": "game",
       "featured": false,
       "description": "Bomb jumping platformer game, developed in a team of 6 over a semester at University using Unity!",
-      "media": { "type": "image", "url": "/media/jobert.png" },
+      "media": {
+        "type": "image",
+        "url": "/media/jobert.png",
+        "width": "1920",
+        "height": "1080"
+      },
       "links": {
         "itchIO": "https://ribeastie.itch.io/joberts-explosive-adventure"
       }
@@ -29,7 +34,12 @@
       "type": "software",
       "featured": true,
       "description": "A fun android painting application for drawing on the go! Supports multiple drawing layers. Integrates with modern Google APIs like image recognition and suggestion. Also features cloud storage using Firebase. Developed by a wonderful team of three: <a href=\"https://github.com/homeofhx\">@homeofhx</a>, <a href=\"https://github.com/sepaloscodigos\">@sepaloscodigos</a>, and myself!",
-      "media": { "type": "image", "url": "/media/pixelPirates.jpg" },
+      "media": {
+        "type": "image",
+        "url": "/media/pixelPirates.jpg",
+        "width": "800",
+        "height": "467"
+      },
       "links": {}
     },
     {
@@ -63,7 +73,9 @@
       "description": "This website was lovingly developed by me! I will do a writeup later :).",
       "media": {
         "type": "image",
-        "url": "/media/websiteScreenshot.png"
+        "url": "/media/websiteScreenshot.png",
+        "width": "1858",
+        "height": "774"
       },
       "links": { "github": "https://github.com/rianlmci/rianlmci.github.io" }
     },
@@ -74,7 +86,9 @@
       "description": "Made for the <a href=\"https://itch.io/jam/gamecraftseptember2023/rate/2268214\">Gamecraft 'Late Start' Game Jam</a>. The zombies are coming, but you overslept! Quickly manage your defenses before the zombies reach your doorstep! My very first game I ever worked on with Gamemaker Studio. The whole game was made in 48 hours!",
       "media": {
         "type": "image",
-        "url": "/media/shelterOverdue.png"
+        "url": "/media/shelterOverdue.png",
+        "width": "315",
+        "height": "250"
       },
       "links": {
         "itchIO": "https://u-t3am.itch.io/shelter-overdue"

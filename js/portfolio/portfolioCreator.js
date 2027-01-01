@@ -161,11 +161,13 @@ function setPortfolioItems(projectData) {
         if (project.media["type"] === "video") {
           media.classList.add("full-percent-size");
         } else {
-          //media.setAttribute("loading", "lazy");
+          media.setAttribute("loading", "lazy");
           media.setAttribute(
             "alt",
             `some visuals from the "${project.title}" project`,
           );
+          media.setAttribute("width",`${project.media["width"]}`);
+          media.setAttribute("height", `${project.media["height"]}`);
         }
         media.setAttribute("src", project.media["url"]);
 

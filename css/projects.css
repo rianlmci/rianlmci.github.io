@@ -58,8 +58,20 @@
   align-items: center;
 }
 
+.project-media-container > iframe, 
+.project-media-container > img {
+  flex: 1;
+}
+
 .project-media-container > iframe {
+  height: auto;
   aspect-ratio: 16/9;
+} 
+
+.project-media-container > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: attr(width) / attr(height);
 }
 
 /*#region mobile view*/
