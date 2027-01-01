@@ -160,6 +160,7 @@ function setPortfolioItems(projectData) {
           : document.createElement("img");
         if (project.media["type"] === "video") {
           media.classList.add("full-percent-size");
+          media.setAttribute("title",`${project.title} video`);
         } else {
           media.setAttribute("loading", "lazy");
           media.setAttribute(
