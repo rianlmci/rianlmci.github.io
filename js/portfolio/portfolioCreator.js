@@ -49,7 +49,7 @@ function getAllUniqueTypes(projectData) {
  * @param {Project[]} projectData - the project data objects that contain all the types
  * @requires HTMLElement with id of #type-buttons
  */
-function setPortfolioTypeButtons(artworkData) {
+function setPortfolioTypeButtons(projectData) {
   const portfolioTypeButtonWrapper = document.getElementById("type-buttons");
 
   const allButton = document.createElement("button");
@@ -58,7 +58,7 @@ function setPortfolioTypeButtons(artworkData) {
   allButton.innerHTML = "all";
   portfolioTypeButtonWrapper.appendChild(allButton);
   allButton.addEventListener("click", () => filterProjectsByType("all"));
-  const uniqueTypes = getAllUniqueTypes(artworkData);
+  const uniqueTypes = getAllUniqueTypes(projectData);
   uniqueTypes.sort();
 
   if (portfolioTypeButtonWrapper) {
