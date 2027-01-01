@@ -66,6 +66,19 @@
         "url": "/media/websiteScreenshot.png"
       },
       "links": { "github": "https://github.com/rianlmci/rianlmci.github.io" }
+    },
+    {
+      "title": "Shelter Overdue",
+      "type": "game",
+      "featured": false,
+      "description": "Made for the <a href=\"https://itch.io/jam/gamecraftseptember2023/rate/2268214\">Gamecraft 'Late Start' Game Jam</a>. The zombies are coming, but you overslept! Quickly manage your defenses before the zombies reach your doorstep! My very first game I ever worked on with Gamemaker Studio. The whole game was made in 48 hours!",
+      "media": {
+        "type": "image",
+        "url": "/media/shelterOverdue.png"
+      },
+      "links": {
+        "itchIO": "https://u-t3am.itch.io/shelter-overdue"
+      }
     }
   ]
 }
