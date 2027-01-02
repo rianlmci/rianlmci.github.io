@@ -17,7 +17,7 @@ const HTML = /*html*/ `
         <a
         class="horizontal-navigation-link"
         href = 
-        "https://docs.google.com/document/d/1SoSS7juWALuWKbWZnU3-DId0KBydtlND/edit?usp=sharing&ouid=111779512617403857500&rtpof=true&sd=true"
+        "/resumes/software-engineering-resume"
       >
         SWE
       </a>
@@ -26,7 +26,7 @@ const HTML = /*html*/ `
         <a
         class="horizontal-navigation-link"
         href = 
-        "https://docs.google.com/document/d/1kmNGBDB8sJvq4hv91X3i3dhw-UUmdoif09bUq_VTYAg/edit?usp=sharing"
+        "/resumes/games-resume"
       >
         Games
       </a>
